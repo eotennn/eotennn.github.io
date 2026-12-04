@@ -1,8 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T21:41:33+00:00",
+  "generatedAt": "2026-12-04T01:11:42+00:00",
   "notice": "Onceki yetkili katalog taramalarinin ozetidir; anlik yayin ve ses dogrulamasi degildir.",
   "items": [
+    {
+      "id": "spotify-album-1Xc6H4eQyUTUMwixB8yJtX",
+      "platform": "Spotify",
+      "type": "album",
+      "title": "Sen Geçtin İçimden",
+      "date": "2026-12-03",
+      "url": "https://open.spotify.com/album/1Xc6H4eQyUTUMwixB8yJtX",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733da0022580fdda4ee68b7ebb",
+      "songs": [],
+      "kind": "Müzik yayını",
+      "addedAt": "2026-12-04T01:11:42.919666Z"
+    },
     {
       "id": "youtube-f47b27be77f8b532c1",
       "platform": "YouTube",
