@@ -1,8 +1,20 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T20:44:06+00:00",
+  "generatedAt": "2026-12-28T06:53:14+00:00",
   "notice": "Onceki yetkili katalog taramalarinin ozetidir; anlik yayin ve ses dogrulamasi degildir.",
   "items": [
+    {
+      "id": "tiktok-cca12b33f936680bc8",
+      "platform": "TikTok",
+      "type": "video",
+      "title": "Son Mektup Eski bir kitabın arasında buldum Sararmış kağıtta yarım kalmış sözler Mürekkebi dağılmış satırların Belli ki çok ağlamı",
+      "date": "2026-12-28",
+      "url": "https://www.tiktok.com/@eoten_aimusicproduction/video/7724206939051265301",
+      "image": "assets/tiktok/tiktok-cca12b33f936680bc828efc2.jpg",
+      "songCandidate": "",
+      "kind": "Video / klip",
+      "addedAt": "2026-12-28T06:53:14.167922Z"
+    },
     {
       "id": "spotify-album-1Xc6H4eQyUTUMwixB8yJtX",
       "platform": "Spotify",
